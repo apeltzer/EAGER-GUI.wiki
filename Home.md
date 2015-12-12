@@ -1,0 +1,3 @@
+Welcome to the EAGER wiki! This is intended to be the main interface through which you may get access to information on the EAGER: Efficient Ancient Genome Reconstruction project. 
+
+There are several subpages available here, describing the installation, maintenance and usage of the EAGER pipeline. We will also update a frequently asked questions page here but in case you experience any issues, problems or do have some questions, you may raise these as issues here, too. We will be looking at these frequently and will try to come back as soon possible to address them! Feedback is always appreciated! 
